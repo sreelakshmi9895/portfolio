@@ -1,0 +1,224 @@
+*{
+    margin: 0;
+    font-family: "Libertinus Serif", serif;
+    box-sizing: border-box;
+}
+#container{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 100px;
+}
+.logo {
+   width: 200px;
+}
+.list-items{
+    list-style: none;
+    margin: 0 20px;
+    display: inline;
+}
+.links{
+    text-decoration: none;
+    color: black;
+    font-weight: 800;
+}
+.links:hover{
+    text-decoration: underline;
+    color: purple;
+}
+.homeContents{
+    margin: 10% 0px 0px 8%;
+}
+#username{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+#lname{
+    color: purple;
+    font-family: "Lobster Two", sans-serif;
+}
+#download{
+    text-decoration: none;
+    background-color: plum;
+    color: firebrick;
+    display: inline-block;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 20px;
+}
+.homeImages{
+    width: 45%;
+    height: 75%;
+    position: absolute;
+    right: 30px;
+    bottom: 0;
+
+}
+.group1{
+    position: absolute;
+    height: 100%;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: bottom 2s,left 2s;
+}
+.homeImages:hover #shape{
+    bottom: 80px;
+}
+.homeImages:hover #girl{
+    left: 40%;
+}
+#about{
+    margin: 15% 8% 0px 8%;
+}
+.sectionHead{
+    text-align: center;
+}
+.mainHead{
+    font-size: 30px;
+}
+.subHead{
+    font-size: 20px;
+    color: green;
+}
+.aboutBody{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+    align-items: center;
+}
+.aboutImg>img{
+  width: 80%;
+}
+.aboutContent{
+    font-size: 20px;
+    text-align: justify;
+}
+.informations{
+ margin-top: 3.5rem;
+}
+.infoBox{
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+.infoBox>span{
+    margin-left: 1rem;
+}
+#skill{
+    margin: 8% 8% 0 8%;
+}
+.skillcontent{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 2rem;
+    margin-top: 20px;
+    align-items: center;
+}
+.Imageskill{
+    width: 100%;
+}
+.bars{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0px;
+    position: relative;
+}
+.barhead,.barpercentage{
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+.basebar{
+    background-color: black;
+    height: 0.5rem;
+    width: 100%;
+    border-radius: 100px;
+    position: absolute;
+    bottom: 0;
+}
+.htmlbar{
+ background-color: darkgoldenrod;
+ width: 92%;
+}
+.cssbar{
+ background-color: darkgoldenrod;
+ width: 85%;
+}
+.jsbar{
+   background-color: darkgoldenrod;
+ width: 72%; 
+}
+.reactbar{
+    background-color: darkgoldenrod;
+ width: 60%; 
+}
+#contact{
+    margin: 80px 8%;
+}
+.iconCollection{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+}
+.icon{
+    /* border: solid; */
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 10px;
+}
+.icon:hover{
+    background-image: linear-gradient(to bottom right, red, yellow);
+}
+.brands{
+    color: black;
+    font-size: 25px;
+}
+.icon:hover .brands{
+    color: azure;
+     animation: rotate 4s;
+}
+@keyframes rotate {
+    0%{
+        transform: rotate(30deg);
+    }
+    20%{
+        transform: rotate(-30deg);
+    }
+    40%{
+        transform: rotate(30deg);
+    }
+}
+footer{
+    margin: 8%;
+}
+#copyright{
+    font-weight: 600;
+    text-align: center;
+}
+.upArrow{
+    float: right;
+    margin: -40px 30px 30px 0px;
+}
+html{
+    scroll-behavior: smooth;
+}
+::-webkit-scrollbar{
+    width: 10px;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: coral;
+    border: 10px;
+}
